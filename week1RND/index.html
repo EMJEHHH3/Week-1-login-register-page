@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login</title>
+
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="title-section">
+        <h1>Login to your account</h1>
+        <p>Enter your credentials to login to your account</p>
+      </div>
+
+      <form id="formLogin">
+        <div class="input-box">
+          <label>Email</label>
+          <input type="email" id="loginEmail" placeholder="johndoe@gmail.com" />
+          <span class="pesan-error" id="errorLoginEmail"></span>
+        </div>
+
+        <div class="input-box">
+          <label>Password</label>
+          <input type="password" id="loginPassword" placeholder="********" />
+          <span class="pesan-error" id="errorLoginPassword"></span>
+        </div>
+
+        <button type="submit" class="tombol-hitam">Login</button>
+      </form>
+
+      <div class="link-bawah">
+        Don't have an account? <a href="register.html">Create an account</a>
+      </div>
+    </div>
+
+    <script type="module" src="./src/login.js"></script>
+  </body>
+</html>

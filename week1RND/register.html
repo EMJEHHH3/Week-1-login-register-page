@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register</title>
+
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="title-section">
+        <h1>Create your account</h1>
+        <p>Let's get started with your 30 days free trial</p>
+      </div>
+
+      <form id="formRegister">
+        <div class="input-box">
+          <label>Name<span class="bintang-merah">*</span></label>
+          <input type="text" id="inputName" placeholder="johndoe" />
+          <span class="pesan-error" id="errorName"></span>
+        </div>
+
+        <div class="input-box">
+          <label>Email<span class="bintang-merah">*</span></label>
+          <input type="email" id="inputEmail" placeholder="johndoe@gmail.com" />
+          <span class="pesan-error" id="errorEmail"></span>
+        </div>
+
+        <div class="input-box">
+          <label>Password<span class="bintang-merah">*</span></label>
+          <input type="password" id="inputPassword" placeholder="********" />
+          <span class="teks-bantuan"
+            >Password needs to have a minimal of 8 characters, 1 uppercase and 1
+            symbol</span
+          >
+          <span class="pesan-error" id="errorPassword"></span>
+        </div>
+
+        <div class="input-box">
+          <label>Retype Password<span class="bintang-merah">*</span></label>
+          <input type="password" id="inputRetype" placeholder="********" />
+          <span class="pesan-error" id="errorRetype"></span>
+        </div>
+
+        <div class="kotak-centang">
+          <input type="checkbox" id="inputTerms" />
+          <label>I agree to all term, privacy policy and fees</label>
+        </div>
+        <span
+          class="pesan-error"
+          id="errorTerms"
+          style="margin-top: -15px; margin-bottom: 15px; display: block"
+        ></span>
+
+        <button type="submit" class="tombol-hitam">Sign Up</button>
+      </form>
+
+      <div class="link-bawah">
+        Already have an account? <a href="index.html">Log in</a>
+      </div>
+    </div>
+
+    <script type="module" src="./src/register.js"></script>
+  </body>
+</html>
